@@ -1,8 +1,6 @@
-# Restored PRCS
+# Introduction to the restored PRCS
 
 [![(Build status)](https://dev.azure.com/kazssym/PRCS%20Salvage/_apis/build/status/kazssym.prcs?branchName=master)](https://dev.azure.com/kazssym/PRCS%20Salvage/_build/latest?definitionId=4&branchName=master)
-
-## Introduction
 
 The [Project Revision Control System (PRCS)][PRCS] had been unmaintained for a
 while to the point where we can no longer build it or run it due to its
